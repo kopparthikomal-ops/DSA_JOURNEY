@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1314-matrix-block-sum](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/1314-matrix-block-sum) |
 | [1480-running-sum-of-1d-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/1480-running-sum-of-1d-array) |
+| [1855-maximum-distance-between-a-pair-of-values](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 ## Hash Table
 |  |
 | ------- |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0283-move-zeroes) |
 | [0876-middle-of-the-linked-list](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0977-squares-of-a-sorted-array) |
+| [1855-maximum-distance-between-a-pair-of-values](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 ## Greedy
 |  |
 | ------- |
@@ -123,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0209-minimum-size-subarray-sum) |
 | [0704-binary-search](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0704-binary-search) |
+| [1855-maximum-distance-between-a-pair-of-values](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 ## Sorting
 |  |
 | ------- |
