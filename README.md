@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0125-valid-palindrome) |
 | [0678-valid-parenthesis-string](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0678-valid-parenthesis-string) |
+| [3856-trim-trailing-vowels](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/3856-trim-trailing-vowels) |
 ## Stack
 |  |
 | ------- |
