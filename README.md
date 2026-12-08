@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0704-binary-search) |
+| [0877-stone-game](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0877-stone-game) |
 ## Hash Table
 |  |
 | ------- |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0189-rotate-array) |
 | [0507-perfect-number](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0509-fibonacci-number) |
+| [0877-stone-game](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0877-stone-game) |
 ## Two Pointers
 |  |
 | ------- |
@@ -141,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0678-valid-parenthesis-string) |
+| [0877-stone-game](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0877-stone-game) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -166,4 +169,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0509-fibonacci-number) |
+## Minimax
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0877-stone-game) |
+## Game Theory
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0877-stone-game) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
