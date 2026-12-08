@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0704-binary-search) |
 | [0877-stone-game](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0877-stone-game) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0974-subarray-sums-divisible-by-k) |
 ## Hash Table
 |  |
 | ------- |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0160-intersection-of-two-linked-lists) |
 | [0560-subarray-sum-equals-k](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0560-subarray-sum-equals-k) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0974-subarray-sums-divisible-by-k) |
 ## String
 |  |
 | ------- |
@@ -157,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0209-minimum-size-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0560-subarray-sum-equals-k) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0974-subarray-sums-divisible-by-k) |
 ## Depth-First Search
 |  |
 | ------- |
