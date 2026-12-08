@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0209-minimum-size-subarray-sum) |
 | [0283-move-zeroes](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0414-third-maximum-number) |
+| [0485-max-consecutive-ones](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0485-max-consecutive-ones) |
 ## Hash Table
 |  |
 | ------- |
