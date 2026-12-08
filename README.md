@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0877-stone-game) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [3857-minimum-cost-to-split-into-ones](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/3857-minimum-cost-to-split-into-ones) |
 ## Two Pointers
 |  |
 | ------- |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0678-valid-parenthesis-string) |
 | [0877-stone-game](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0877-stone-game) |
+| [3857-minimum-cost-to-split-into-ones](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/3857-minimum-cost-to-split-into-ones) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
