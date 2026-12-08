@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0877-stone-game) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0977-squares-of-a-sorted-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0977-squares-of-a-sorted-array) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Hash Table
 |  |
 | ------- |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0507-perfect-number](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0877-stone-game) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Two Pointers
 |  |
 | ------- |
