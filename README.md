@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0209-minimum-size-subarray-sum) |
+| [0217-contains-duplicate](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0485-max-consecutive-ones) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0160-intersection-of-two-linked-lists) |
+| [0217-contains-duplicate](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0217-contains-duplicate) |
 | [0560-subarray-sum-equals-k](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0974-subarray-sums-divisible-by-k) |
 ## String
@@ -135,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0075-sort-colors) |
+| [0217-contains-duplicate](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0217-contains-duplicate) |
 | [0414-third-maximum-number](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0414-third-maximum-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0977-squares-of-a-sorted-array) |
 ## Quicksort
