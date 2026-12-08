@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0977-squares-of-a-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1314-matrix-block-sum](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/1314-matrix-block-sum) |
+| [1480-running-sum-of-1d-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/1480-running-sum-of-1d-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1314-matrix-block-sum](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/1314-matrix-block-sum) |
+| [1480-running-sum-of-1d-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/1480-running-sum-of-1d-array) |
 ## Depth-First Search
 |  |
 | ------- |
