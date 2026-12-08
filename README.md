@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Hash Table
 |  |
 | ------- |
@@ -87,4 +88,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0078-subsets) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
