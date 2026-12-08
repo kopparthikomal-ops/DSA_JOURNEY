@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0704-binary-search) |
 | [0877-stone-game](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0877-stone-game) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0974-subarray-sums-divisible-by-k) |
+| [0977-squares-of-a-sorted-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0283-move-zeroes) |
 | [0876-middle-of-the-linked-list](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0876-middle-of-the-linked-list) |
+| [0977-squares-of-a-sorted-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0977-squares-of-a-sorted-array) |
 ## Greedy
 |  |
 | ------- |
@@ -122,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0075-sort-colors) |
 | [0414-third-maximum-number](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0414-third-maximum-number) |
+| [0977-squares-of-a-sorted-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0977-squares-of-a-sorted-array) |
 ## Quicksort
 |  |
 | ------- |
