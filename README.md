@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0189-rotate-array) |
 | [0507-perfect-number](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0507-perfect-number) |
+| [0509-fibonacci-number](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0509-fibonacci-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0203-remove-linked-list-elements](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0234-palindrome-linked-list) |
+| [0509-fibonacci-number](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0509-fibonacci-number) |
 ## Binary Search
 |  |
 | ------- |
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0509-fibonacci-number](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0509-fibonacci-number) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -147,4 +150,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
