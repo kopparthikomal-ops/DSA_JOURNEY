@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0035-search-insert-position) |
+| [0075-sort-colors](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0075-sort-colors) |
 ## Hash Table
 |  |
 | ------- |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0027-remove-element) |
+| [0075-sort-colors](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0075-sort-colors) |
 ## Greedy
 |  |
 | ------- |
@@ -61,4 +63,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0035-search-insert-position) |
+## Sorting
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0075-sort-colors) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
