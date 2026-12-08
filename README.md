@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1314-matrix-block-sum](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/1314-matrix-block-sum) |
 | [1480-running-sum-of-1d-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/1480-running-sum-of-1d-array) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/1855-maximum-distance-between-a-pair-of-values) |
+| [1929-concatenation-of-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -200,4 +201,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1314-matrix-block-sum](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/1314-matrix-block-sum) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
