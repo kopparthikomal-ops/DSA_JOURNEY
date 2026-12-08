@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0209-minimum-size-subarray-sum) |
+| [0283-move-zeroes](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0283-move-zeroes) |
 ## Hash Table
 |  |
 | ------- |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0234-palindrome-linked-list) |
+| [0283-move-zeroes](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0283-move-zeroes) |
 ## Greedy
 |  |
 | ------- |
