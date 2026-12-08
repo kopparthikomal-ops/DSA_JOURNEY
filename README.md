@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0189-rotate-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0009-palindrome-number) |
+| [0189-rotate-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0189-rotate-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -54,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0189-rotate-array) |
 ## Greedy
 |  |
 | ------- |
