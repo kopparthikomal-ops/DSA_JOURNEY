@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0084-largest-rectangle-in-histogram](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0084-largest-rectangle-in-histogram) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0084-largest-rectangle-in-histogram) |
 | [0234-palindrome-linked-list](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0234-palindrome-linked-list) |
 | [0678-valid-parenthesis-string](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0678-valid-parenthesis-string) |
 ## Bracket Sequences
@@ -221,4 +223,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0084-largest-rectangle-in-histogram) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
