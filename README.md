@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0035-search-insert-position) |
+| [0042-trapping-rain-water](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0042-trapping-rain-water) |
 | [0234-palindrome-linked-list](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0234-palindrome-linked-list) |
 | [0678-valid-parenthesis-string](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0678-valid-parenthesis-string) |
 ## Bracket Sequences
@@ -79,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0125-valid-palindrome) |
@@ -160,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0042-trapping-rain-water) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0678-valid-parenthesis-string) |
@@ -213,4 +217,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/1929-concatenation-of-array) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
