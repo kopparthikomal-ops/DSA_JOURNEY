@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0217-contains-duplicate) |
+| [0239-sliding-window-maximum](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0485-max-consecutive-ones) |
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0209-minimum-size-subarray-sum) |
+| [0239-sliding-window-maximum](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0239-sliding-window-maximum) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -235,4 +237,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0084-largest-rectangle-in-histogram) |
+| [0239-sliding-window-maximum](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0239-sliding-window-maximum) |
+## Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0239-sliding-window-maximum) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
