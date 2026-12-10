@@ -3,7 +3,7 @@ class Solution {
         int n= nums.length;
         int ans[] = new int[n-k+1];
         if(k==1 || n==1){return nums;}
-        Deque <Integer> Q = new ArrayDeque<>();
+        ArrayDeque <Integer> Q = new ArrayDeque<>();
         Q.offerFirst(0);
         for(int i=1;i<n;i++){
             if(Q.peekFirst()<i-k+1){
