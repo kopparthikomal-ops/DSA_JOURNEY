@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0485-max-consecutive-ones) |
+| [0496-next-greater-element-i](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0704-binary-search) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0160-intersection-of-two-linked-lists) |
 | [0217-contains-duplicate](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0217-contains-duplicate) |
+| [0496-next-greater-element-i](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0974-subarray-sums-divisible-by-k) |
 ## String
@@ -61,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0084-largest-rectangle-in-histogram) |
 | [0234-palindrome-linked-list](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0234-palindrome-linked-list) |
+| [0496-next-greater-element-i](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0678-valid-parenthesis-string) |
 ## Bracket Sequences
@@ -226,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0084-largest-rectangle-in-histogram) |
+| [0496-next-greater-element-i](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/kopparthikomal-ops/DSA_JOURNEY/tree/master/0503-next-greater-element-ii) |
 ## Range Minimum/Maximum Query
 |  |
